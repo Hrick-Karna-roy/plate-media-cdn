@@ -1,33 +1,5 @@
 {
   "files": {
-    "gramcheck_w01/gc05_kidneys.mp4": {
-      "bytes": 2170401,
-      "uploaded_at": "2026-12-05T19:35:29+00:00"
-    },
-    "gramcheck_w02/gc06_rawegg.mp4": {
-      "bytes": 2349255,
-      "uploaded_at": "2026-12-05T19:32:25+00:00"
-    },
-    "gramcheck_w02/gc07_quiz.mp4": {
-      "bytes": 1783183,
-      "uploaded_at": "2026-12-05T19:32:25+00:00"
-    },
-    "gramcheck_w02/gc08_haldi.mp4": {
-      "bytes": 2256989,
-      "uploaded_at": "2026-12-05T19:32:25+00:00"
-    },
-    "gramcheck_w02/gc09_rupee.mp4": {
-      "bytes": 2446418,
-      "uploaded_at": "2026-12-05T19:32:25+00:00"
-    },
-    "gramcheck_w02/gc10_buffet.mp4": {
-      "bytes": 2233262,
-      "uploaded_at": "2026-12-05T19:32:25+00:00"
-    },
-    "gramcheck_w02/gc11_30g.mp4": {
-      "bytes": 2016963,
-      "uploaded_at": "2026-12-05T19:32:25+00:00"
-    },
     "gramcheck_w03/gc12_soya.mp4": {
       "bytes": 2236079,
       "uploaded_at": "2026-12-12T10:15:35+00:00"
@@ -75,18 +47,6 @@
     "gramcheck_w03/gc18_chai_hq.mp4": {
       "bytes": 7823544,
       "uploaded_at": "2026-12-14T07:50:11+00:00"
-    },
-    "week_01/w01_d5_reel.mp4": {
-      "bytes": 3987527,
-      "uploaded_at": "2026-12-05T19:22:39+00:00"
-    },
-    "week_01/w01_d6_reel.mp4": {
-      "bytes": 5174411,
-      "uploaded_at": "2026-12-05T19:22:39+00:00"
-    },
-    "week_01/w01_d7_reel.mp4": {
-      "bytes": 4784306,
-      "uploaded_at": "2026-12-05T19:22:39+00:00"
     },
     "week_02/w02_d1_carousel_s1.jpg": {
       "bytes": 270000,

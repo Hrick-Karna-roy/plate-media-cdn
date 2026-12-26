@@ -1,48 +1,20 @@
 {
   "files": {
-    "gramcheck_w03/gc12_soya.mp4": {
-      "bytes": 2236079,
-      "uploaded_at": "2026-12-12T10:15:35+00:00"
-    },
-    "gramcheck_w03/gc13_chicken.mp4": {
-      "bytes": 1884233,
-      "uploaded_at": "2026-12-12T10:15:35+00:00"
-    },
-    "gramcheck_w03/gc14_msg.mp4": {
-      "bytes": 2480702,
-      "uploaded_at": "2026-12-12T10:15:35+00:00"
-    },
     "gramcheck_w03/gc14_msg_hq.mp4": {
       "bytes": 8301772,
       "uploaded_at": "2026-12-14T07:50:11+00:00"
-    },
-    "gramcheck_w03/gc15_rice.mp4": {
-      "bytes": 2206576,
-      "uploaded_at": "2026-12-12T10:15:35+00:00"
     },
     "gramcheck_w03/gc15_rice_hq.mp4": {
       "bytes": 7116678,
       "uploaded_at": "2026-12-14T07:50:11+00:00"
     },
-    "gramcheck_w03/gc16_nuts.mp4": {
-      "bytes": 2005011,
-      "uploaded_at": "2026-12-12T10:15:35+00:00"
-    },
     "gramcheck_w03/gc16_nuts_hq.mp4": {
       "bytes": 6608602,
       "uploaded_at": "2026-12-14T07:50:11+00:00"
     },
-    "gramcheck_w03/gc17_walk.mp4": {
-      "bytes": 2198938,
-      "uploaded_at": "2026-12-12T10:15:35+00:00"
-    },
     "gramcheck_w03/gc17_walk_hq.mp4": {
       "bytes": 7174437,
       "uploaded_at": "2026-12-14T07:50:11+00:00"
-    },
-    "gramcheck_w03/gc18_chai.mp4": {
-      "bytes": 2428382,
-      "uploaded_at": "2026-12-12T10:15:35+00:00"
     },
     "gramcheck_w03/gc18_chai_hq.mp4": {
       "bytes": 7823544,
@@ -104,253 +76,93 @@
       "bytes": 6558324,
       "uploaded_at": "2026-12-20T17:41:24+00:00"
     },
-    "week_02/w02_d2_carousel_s1.jpg": {
-      "bytes": 227039,
-      "uploaded_at": "2026-12-12T10:16:36+00:00"
-    },
     "week_02/w02_d2_carousel_s1_hq.jpg": {
       "bytes": 405870,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
-    },
-    "week_02/w02_d2_carousel_s2.jpg": {
-      "bytes": 133393,
-      "uploaded_at": "2026-12-12T10:16:36+00:00"
     },
     "week_02/w02_d2_carousel_s2_hq.jpg": {
       "bytes": 245676,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
     },
-    "week_02/w02_d2_carousel_s3.jpg": {
-      "bytes": 189154,
-      "uploaded_at": "2026-12-12T10:16:36+00:00"
-    },
     "week_02/w02_d2_carousel_s3_hq.jpg": {
       "bytes": 346102,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
-    },
-    "week_02/w02_d2_carousel_s4.jpg": {
-      "bytes": 141839,
-      "uploaded_at": "2026-12-12T10:16:36+00:00"
     },
     "week_02/w02_d2_carousel_s4_hq.jpg": {
       "bytes": 267292,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
     },
-    "week_02/w02_d2_carousel_s5.jpg": {
-      "bytes": 124257,
-      "uploaded_at": "2026-12-12T10:16:36+00:00"
-    },
     "week_02/w02_d2_carousel_s5_hq.jpg": {
       "bytes": 201716,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
-    },
-    "week_02/w02_d2_reel.mp4": {
-      "bytes": 651406,
-      "uploaded_at": "2026-12-12T10:16:36+00:00"
     },
     "week_02/w02_d2_reel_hq.mp4": {
       "bytes": 4391603,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
     },
-    "week_02/w02_d3_carousel_s1.jpg": {
-      "bytes": 187851,
-      "uploaded_at": "2026-12-12T10:16:36+00:00"
-    },
     "week_02/w02_d3_carousel_s1_hq.jpg": {
       "bytes": 337937,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
-    },
-    "week_02/w02_d3_carousel_s2.jpg": {
-      "bytes": 206487,
-      "uploaded_at": "2026-12-12T10:16:36+00:00"
     },
     "week_02/w02_d3_carousel_s2_hq.jpg": {
       "bytes": 368027,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
     },
-    "week_02/w02_d3_carousel_s3.jpg": {
-      "bytes": 200391,
-      "uploaded_at": "2026-12-12T10:16:36+00:00"
-    },
     "week_02/w02_d3_carousel_s3_hq.jpg": {
       "bytes": 362982,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
-    },
-    "week_02/w02_d3_carousel_s4.jpg": {
-      "bytes": 202888,
-      "uploaded_at": "2026-12-12T10:16:36+00:00"
     },
     "week_02/w02_d3_carousel_s4_hq.jpg": {
       "bytes": 364611,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
     },
-    "week_02/w02_d3_carousel_s5.jpg": {
-      "bytes": 126165,
-      "uploaded_at": "2026-12-12T10:16:36+00:00"
-    },
     "week_02/w02_d3_carousel_s5_hq.jpg": {
       "bytes": 206216,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
-    },
-    "week_02/w02_d3_reel.mp4": {
-      "bytes": 2810103,
-      "uploaded_at": "2026-12-12T10:16:36+00:00"
     },
     "week_02/w02_d3_reel_hq.mp4": {
       "bytes": 11214788,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
     },
-    "week_02/w02_d4_carousel_s1.jpg": {
-      "bytes": 220280,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
     "week_02/w02_d4_carousel_s1_hq.jpg": {
       "bytes": 396102,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
-    },
-    "week_02/w02_d4_carousel_s1_v2.jpg": {
-      "bytes": 220308,
-      "uploaded_at": "2026-12-12T12:10:43+00:00"
-    },
-    "week_02/w02_d4_carousel_s2.jpg": {
-      "bytes": 126425,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
     },
     "week_02/w02_d4_carousel_s2_hq.jpg": {
       "bytes": 231182,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
     },
-    "week_02/w02_d4_carousel_s3.jpg": {
-      "bytes": 147100,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
     "week_02/w02_d4_carousel_s3_hq.jpg": {
       "bytes": 268537,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
-    },
-    "week_02/w02_d4_carousel_s4.jpg": {
-      "bytes": 126899,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
     },
     "week_02/w02_d4_carousel_s4_hq.jpg": {
       "bytes": 238034,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
     },
-    "week_02/w02_d4_carousel_s5.jpg": {
-      "bytes": 123749,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
     "week_02/w02_d4_carousel_s5_hq.jpg": {
       "bytes": 200797,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
-    },
-    "week_02/w02_d4_carousel_s5_v2.jpg": {
-      "bytes": 123661,
-      "uploaded_at": "2026-12-12T12:10:43+00:00"
-    },
-    "week_02/w02_d4_reel.mp4": {
-      "bytes": 3142455,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d5_carousel_s1.jpg": {
-      "bytes": 268588,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d5_carousel_s2.jpg": {
-      "bytes": 131078,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d5_carousel_s3.jpg": {
-      "bytes": 193614,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d5_carousel_s4.jpg": {
-      "bytes": 140672,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d5_carousel_s5.jpg": {
-      "bytes": 124231,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d5_reel.mp4": {
-      "bytes": 730955,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d6_carousel_s1.jpg": {
-      "bytes": 226272,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
     },
     "week_02/w02_d6_carousel_s1_hq.jpg": {
       "bytes": 410217,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
     },
-    "week_02/w02_d6_carousel_s2.jpg": {
-      "bytes": 129237,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
     "week_02/w02_d6_carousel_s2_hq.jpg": {
       "bytes": 237603,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
-    },
-    "week_02/w02_d6_carousel_s3.jpg": {
-      "bytes": 182246,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
     },
     "week_02/w02_d6_carousel_s3_hq.jpg": {
       "bytes": 336876,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
     },
-    "week_02/w02_d6_carousel_s4.jpg": {
-      "bytes": 131948,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
     "week_02/w02_d6_carousel_s4_hq.jpg": {
       "bytes": 248208,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
     },
-    "week_02/w02_d6_carousel_s5.jpg": {
-      "bytes": 123914,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
     "week_02/w02_d6_carousel_s5_hq.jpg": {
       "bytes": 201347,
       "uploaded_at": "2026-12-14T07:49:44+00:00"
-    },
-    "week_02/w02_d6_reel.mp4": {
-      "bytes": 2618700,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d7_carousel_s1.jpg": {
-      "bytes": 278581,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d7_carousel_s1_v2.jpg": {
-      "bytes": 278661,
-      "uploaded_at": "2026-12-12T12:10:43+00:00"
-    },
-    "week_02/w02_d7_carousel_s2.jpg": {
-      "bytes": 184681,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d7_carousel_s3.jpg": {
-      "bytes": 181071,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d7_carousel_s4.jpg": {
-      "bytes": 178997,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d7_carousel_s5.jpg": {
-      "bytes": 124976,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
-    },
-    "week_02/w02_d7_carousel_s5_v2.jpg": {
-      "bytes": 125022,
-      "uploaded_at": "2026-12-12T12:10:43+00:00"
-    },
-    "week_02/w02_d7_reel.mp4": {
-      "bytes": 692146,
-      "uploaded_at": "2026-12-12T10:13:29+00:00"
     },
     "week_02/w02_d7_reel_hq.mp4": {
       "bytes": 5515793,
